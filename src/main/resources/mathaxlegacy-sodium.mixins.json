@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "mathax.legacy.client.mixin.sodium",
+  "compatibilityLevel": "JAVA_16",
+  "client": [
+    "SodiumBlockOcculsionCacheMixin",
+    "SodiumBlockRendererMixin",
+    "SodiumFluidRendererMixin",
+    "SodiumLightDataAccessMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
